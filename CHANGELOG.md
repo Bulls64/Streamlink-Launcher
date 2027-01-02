@@ -14,6 +14,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Changed
 - **Website: Launcher 1.8.0 and Chat 0.4.0 for macOS** (five languages): `.dmg` download links and a Mac install step on the home page; in the documentation, macOS requirements, installing Streamlink with Homebrew, first launch of a non-notarized app, data folders in `~/Library/Application Support`, updating and uninstalling on a Mac, and a troubleshooting entry for *“unidentified developer”*.
 
+### Fixed
+- **AppImage build**: Tcl and Tk are downloaded by exact commit instead of by tag. Tcl's authors moved their `core-9-0-4` tag (same source code, different commit), and the build's integrity check refused it.
+
 ## [1.8.0] - 2026-11-17
 
 ### Added
@@ -311,6 +314,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Modifié
 - **Site : Launcher 1.8.0 et Chat 0.4.0 pour macOS** (cinq langues) : liens de téléchargement `.dmg` et étape d'installation sur Mac en page d'accueil ; dans la documentation, configuration requise sous macOS, installation de Streamlink avec Homebrew, premier lancement d'une app non notarisée, dossiers de données dans `~/Library/Application Support`, mise à jour et désinstallation sur Mac, et une entrée de dépannage pour *« développeur non identifié »*.
+
+### Corrigé
+- **Compilation de l'AppImage** : Tcl et Tk sont téléchargés par leur commit exact et non par leur étiquette. Les auteurs de Tcl ont déplacé leur étiquette `core-9-0-4` (même code source, autre commit), et le contrôle d'intégrité de la compilation la refusait.
 
 ## [1.8.0] - 2026-11-17
 
